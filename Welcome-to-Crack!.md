@@ -3,29 +3,29 @@ Welcome to the Team-Crack wiki!
 **Point system**
 * Buildings
 
-    -House -
+    -House -$120K
 
-    -School - 
+    -School -$5M
 
-    -Hospital -
+    -Hospital -$8M
     
-    -Skyscraper -
+    -Skyscraper -$20M
     
 * Cars
 
-    -Black -
+    -Black -$20k
 
-    -Purple -
+    -Purple -$30k
 
-    -Red -
+    -Red -$100k
 
 * Others
 
-    -Grass
+    -Grass -$1k
 
-    -Trees
+    -Trees -$2k
 
-    -Road
+    -Road -$10k
 
 
 If we have time:
